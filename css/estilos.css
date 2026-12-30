@@ -1,0 +1,54 @@
+/* =========================================================
+   Café La Troncal — Hoja de estilos de la demostración
+   Desarrollo Web · Unidad 2 · Clase 1: Introducción a CSS
+   ========================================================= */
+
+/* ===== Estilos generales (se heredan) ===== */
+body {
+  font-family: Arial, sans-serif;
+  color: #333333;
+  background-color: #fdf6ec;
+  margin: 0;
+}
+
+/* ===== Encabezado ===== */
+header {
+  background-color: #6b3e26;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+/* ===== Contenido ===== */
+main {
+  padding: 24px;
+}
+
+h2 {
+  color: #6b3e26;
+  border-bottom: 2px solid #d97706;
+}
+
+li {
+  line-height: 1.8;
+}
+
+.destacado {
+  background-color: #d97706;
+  color: #ffffff;
+  padding: 12px;
+  font-weight: bold;
+}
+
+/* ===== Pie de página ===== */
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777777;
+  padding: 16px;
+}
